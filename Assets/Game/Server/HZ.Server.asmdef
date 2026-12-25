@@ -1,0 +1,10 @@
+{
+  "name": "HZ.Server",
+  "rootNamespace": "HZ.Server",
+  "references": [
+    "HZ.Core"
+  ],
+  "defineConstraints": [
+    "UNITY_SERVER"
+  ]
+}

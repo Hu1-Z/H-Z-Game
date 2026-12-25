@@ -1,0 +1,10 @@
+{
+  "name": "HZ.Client",
+  "rootNamespace": "HZ.Client",
+  "references": [
+    "HZ.Core"
+  ],
+  "defineConstraints": [
+    "!UNITY_SERVER"
+  ]
+}
